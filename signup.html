@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="signup-container">
+
+    <h2>Create Account</h2>
+
+    <form id="signupForm">
+
+      <!-- email field-->
+      <div class="input-group">
+        <input type="text" id="email" placeholder="Email">
+        <span class="error" id="emailError"></span>
+      </div>
+
+      <!-- password field-->
+      <div class="input-group">
+        <input type="password" id="password" placeholder="Password">
+        <span class="error" id="passwordError"></span>
+      </div>
+      <!-- submit button -->
+      <button type="submit" class="btn">Submit</button>
+      <br><br>
+      <!-- back button -->
+      <a href="index.html">Back</a>
+    </form>
+
+  </div>
+      <!--javaScript file-->
+  <script src="validate.js"></script>
+</body>
+</html>
